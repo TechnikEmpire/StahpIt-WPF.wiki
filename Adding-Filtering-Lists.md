@@ -1,0 +1,1 @@
+Currently, Stahp It does not register itself as the OS handler for a Adblock Plus URI scheme. Users can add Adblock Plus formatted filtering lists manually.
